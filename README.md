@@ -4,6 +4,8 @@ A practical, open learning path from tensor math to accelerator architecture. Th
 
 ## Progress dashboard
 
+[Open the interactive learning portal](https://captstarkvader-cloud.github.io/neural-accelerator-learning/) · [Browse the repository](https://github.com/captstarkvader-cloud/neural-accelerator-learning)
+
 | Status | Current record |
 |---|---|
 | Completed days | 0 / 15 |

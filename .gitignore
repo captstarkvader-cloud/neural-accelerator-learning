@@ -5,3 +5,5 @@ notes/
 *.vcd
 *.fst
 __pycache__/
+site/content/
+site/data.json
