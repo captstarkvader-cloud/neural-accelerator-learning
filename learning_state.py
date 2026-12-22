@@ -13,9 +13,9 @@ CATEGORIES = {
     "documentation": 5,
 }
 STAGES = [
-    "retention_quiz", "prerequisite_assessment", "guided_study",
+    "daily_guide", "retention_quiz", "prerequisite_diagnostic", "guided_study",
     "mathematical_practice", "implementation_lab", "hardware_challenge",
-    "closed_book_exam", "technical_viva", "final_evaluation",
+    "awaiting_exam", "closed_book_exam", "technical_viva", "final_evaluation",
     "remediation", "completion",
 ]
 
@@ -66,8 +66,8 @@ def start_day(state: dict[str, Any], day: int) -> None:
         raise ValueError("An active learning day is already in progress")
     if day in state.get("completed_days", []):
         raise ValueError("This day is already complete")
-    state["current_stage"] = "retention_quiz"
-    state["current_activity"] = f"Day {day}: previous-learning retention quiz"
+    state["current_stage"] = "daily_guide"
+    state["current_activity"] = f"Day {day}: present the complete study checklist first"
 
 
 
@@ -80,14 +80,28 @@ def resume_stage(state: dict[str, Any]) -> dict[str, Any]:
             "current_activity": state.get("current_activity", "")}
 
 
+
+def start_exam(state: dict[str, Any], readiness_confirmed: bool) -> None:
+    """Open the closed-book exam only after explicit learner readiness."""
+    if state.get("current_stage") != "awaiting_exam":
+        raise ValueError("Study and practice stages are not complete")
+    if readiness_confirmed is not True:
+        raise ValueError("Learner must explicitly confirm study and practice are finished")
+    state["current_stage"] = "closed_book_exam"
+    state["current_activity"] = f"Day {state['current_day']}: closed-book examination"
+
+
 def advance(state: dict[str, Any], evidence: dict[str, Any]) -> str:
     """Advance exactly one stage after evidence for the current activity is supplied."""
     current = state.get("current_stage")
     if current not in STAGES[:-1]:
         raise ValueError("No active stage to advance")
+    if current == "awaiting_exam":
+        raise ValueError("Wait for explicit study/practice completion, then use start_exam")
     requirements = {
-        "retention_quiz": lambda e: type(e.get("score")) is int and 0 <= e["score"] <= 100,
-        "prerequisite_assessment": lambda e: e.get("assessment_completed") is True and type(e.get("score")) is int,
+        "daily_guide": lambda e: e.get("guide_presented") is True,
+        "retention_quiz": lambda e: e.get("not_applicable") is True or (type(e.get("score")) is int and 0 <= e["score"] <= 100),
+        "prerequisite_diagnostic": lambda e: e.get("skipped") is True or e.get("diagnostic_completed") is True,
         "guided_study": lambda e: bool(e.get("resources_completed")),
         "mathematical_practice": lambda e: bool(e.get("work_summary") or e.get("work_path")),
         "implementation_lab": lambda e: bool(e.get("submission_path")) and e.get("tests_passed") is True,
@@ -99,6 +113,9 @@ def advance(state: dict[str, Any], evidence: dict[str, Any]) -> str:
     }
     if not requirements[current](evidence):
         raise ValueError(f"Insufficient evidence to complete stage: {current}")
+    if current == "hardware_challenge":
+        state["current_stage"] = "awaiting_exam"
+        return state["current_stage"]
     if current == "final_evaluation" and not day_passes(evidence["assessment"]):
         state["current_stage"] = "remediation"
         return state["current_stage"]

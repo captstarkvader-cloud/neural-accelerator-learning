@@ -1,5 +1,5 @@
 import unittest
-from learning_state import advance, calculate_grade, complete_day, start_day, resume_stage, day_passes, enqueue_retention, progress, record_attempt, record_retention_result, retention_dates, validate_state
+from learning_state import advance, calculate_grade, complete_day, start_day, resume_stage, day_passes, enqueue_retention, progress, record_attempt, record_retention_result, retention_dates, start_exam, validate_state
 
 BASE = {"scores": {"conceptual": 16, "mathematical": 16, "implementation": 20,
                     "hardware": 16, "viva": 8, "documentation": 4},
@@ -37,7 +37,10 @@ class LearningStateTests(unittest.TestCase):
         state = {"current_day": 1, "current_stage": "not_started", "completed_days": []}
         with self.assertRaises(ValueError): start_day(state, 2)
         start_day(state, 1)
-        self.assertEqual(state["current_stage"], "retention_quiz")
+        self.assertEqual(state["current_stage"], "daily_guide")
+        self.assertEqual(advance(state, {"guide_presented": True}), "retention_quiz")
+        self.assertEqual(advance(state, {"not_applicable": True}), "prerequisite_diagnostic")
+        self.assertEqual(advance(state, {"skipped": True}), "guided_study")
 
     def test_resume_keeps_persisted_stage_and_activity(self):
         state = {"current_day": 3, "current_stage": "implementation_lab",
@@ -63,7 +66,26 @@ class LearningStateTests(unittest.TestCase):
     def test_stage_requires_evidence_and_advances_one_step(self):
         state = {"current_stage": "retention_quiz"}
         with self.assertRaises(ValueError): advance(state, {})
-        self.assertEqual(advance(state, {"score": 60}), "prerequisite_assessment")
+        self.assertEqual(advance(state, {"score": 60}), "prerequisite_diagnostic")
+
+    def test_prerequisite_diagnostic_is_ungraded_and_skippable(self):
+        state = {"current_stage": "prerequisite_diagnostic", "assessment_scores": {}}
+        with self.assertRaises(ValueError): advance(state, {})
+        self.assertEqual(advance(state, {"skipped": True}), "guided_study")
+        state["current_stage"] = "prerequisite_diagnostic"
+        self.assertEqual(advance(state, {"diagnostic_completed": True, "score": 0, "knowledge_gaps": ["shape"]}), "guided_study")
+        self.assertEqual(state["assessment_scores"], {})
+
+    def test_exam_waits_for_explicit_readiness(self):
+        state = {"current_day": 1, "current_stage": "guided_study"}
+        with self.assertRaises(ValueError): start_exam(state, True)
+        state["current_stage"] = "hardware_challenge"
+        self.assertEqual(advance(state, {"work_summary": "completed architecture mapping"}), "awaiting_exam")
+        with self.assertRaises(ValueError): start_exam(state, False)
+        with self.assertRaises(ValueError): advance(state, {"exam_complete": True, "scores": {"conceptual": 20}})
+        self.assertEqual(state["current_stage"], "awaiting_exam")
+        start_exam(state, True)
+        self.assertEqual(state["current_stage"], "closed_book_exam")
 
     def test_retention_schedule(self):
         self.assertEqual(retention_dates("2026-01-01"), ["2026-01-02", "2026-01-04", "2026-01-08", "2026-01-16", "2026-01-31"])

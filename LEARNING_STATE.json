@@ -1,10 +1,22 @@
 {
   "schema_version": 1,
   "current_day": 1,
-  "current_stage": "not_started",
-  "current_activity": "Waiting for explicit Start Day 1",
-  "learning_objectives": [],
-  "completed_activities": [],
+  "current_stage": "guided_study",
+  "current_activity": "Day 1 guided study: complete the full study checklist; prerequisite diagnostic is optional",
+  "learning_objectives": [
+    "Interpret tensor order and shape",
+    "Trace Y[i,j]=sum_k X[i,k]W[k,j] and identify M,K,N",
+    "Explain row-major matrix element offsets and when transpose requires copying",
+    "Relate fixed and varying indices to operand reuse at a processing element"
+  ],
+  "completed_activities": [
+    {
+      "day": 1,
+      "stage": "retention_quiz",
+      "status": "not_applicable",
+      "reason": "No previously assessed concepts and no due retention reviews"
+    }
+  ],
   "completed_days": [],
   "days": {},
   "assignment_submissions": [],
@@ -27,5 +39,5 @@
     "90": null
   },
   "last_completed_session": null,
-  "recommended_next_activity": "Start Day 1 when explicitly requested"
+  "recommended_next_activity": "Complete the mandatory Day 1 theory and lecture block"
 }
