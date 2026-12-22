@@ -1,6 +1,6 @@
 # Prioritized reading list
 
-Mandatory in day order. Times are study allocations. Local extracts downloaded and checked. Primary and official sources are preferred. Short descriptions and section selections are given below.
+Mandatory core selections are listed in day order. Each is a 45–60 minute assignment. Optional deeper study is marked recommended or optional and should not be added to the daily core unless time remains. Local extracts were checked. Primary and official sources are preferred.
 
 1. [Matrix--Matrix Multiplication and Reduction](library/linear-algebra.md) · 45 min · Linear algebra and tensors. Before reading, watch the complete [3Blue1Brown Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) series over Days 1–2.
 2. [Hidden Layers and Activation Functions](library/mlp.md) · 45 min · Neural forward propagation. Pair with Karpathy’s [micrograd lecture](https://www.youtube.com/watch?v=VMj-3S1tku0), especially neuron, graph backward and optimization sections.
@@ -24,7 +24,7 @@ Use the [topic-organized video library](VIDEOS.md). It includes complete linear 
 
 ## Mamba evolution
 
-- Advanced mandatory, 60–90 min after Mamba-1 — Gu and Dao, [Transformers are SSMs](https://arxiv.org/abs/2405.21060), §§2–4 and SSD algorithm. Contrast selective scan and head-wise chunked state-space duality.
+- Advanced mandatory, 60–90 min after Mamba-1 — Gu and Dao, [Transformers are SSMs](https://arxiv.org/abs/2405.21060), §§2–4 and SSD algorithm. Contrast selective scan and head-wise chunked state-space duality. Also listed in the [video and advanced study guide](VIDEOS.md).
 
 ## Foundational architecture papers
 
