@@ -1,9 +1,11 @@
 import unittest
-from learning_state import advance, calculate_grade, complete_day, start_day, day_passes, enqueue_retention, progress, record_attempt, record_retention_result, retention_dates, validate_state
+from learning_state import advance, calculate_grade, complete_day, start_day, resume_stage, day_passes, enqueue_retention, progress, record_attempt, record_retention_result, retention_dates, validate_state
 
 BASE = {"scores": {"conceptual": 16, "mathematical": 16, "implementation": 20,
                     "hardware": 16, "viva": 8, "documentation": 4},
         "mandatory_tests_passed": True, "viva_completed": True,
+        "closed_book_exam": {"completed": True, "closed_book": True,
+                             "scores": {"conceptual": 16, "mathematical": 16}},
         "critical_misconceptions": []}
 
 class LearningStateTests(unittest.TestCase):
@@ -25,6 +27,8 @@ class LearningStateTests(unittest.TestCase):
         self.assertTrue(day_passes(BASE))
         low = {**BASE, "scores": {**BASE["scores"], "viva": 6}}
         self.assertFalse(day_passes(low))
+        self.assertFalse(day_passes({**BASE, "closed_book_exam": {"completed": False, "closed_book": True, "scores": {"conceptual": 20, "mathematical": 20}}}))
+        self.assertFalse(day_passes({**BASE, "closed_book_exam": {"completed": True, "closed_book": True, "scores": {"conceptual": 10, "mathematical": 16}}}))
         self.assertFalse(day_passes({**BASE, "mandatory_tests_passed": False}))
         self.assertFalse(day_passes({**BASE, "viva_completed": False}))
         self.assertFalse(day_passes({**BASE, "critical_misconceptions": ["shape confusion"]}))
@@ -34,6 +38,14 @@ class LearningStateTests(unittest.TestCase):
         with self.assertRaises(ValueError): start_day(state, 2)
         start_day(state, 1)
         self.assertEqual(state["current_stage"], "retention_quiz")
+
+    def test_resume_keeps_persisted_stage_and_activity(self):
+        state = {"current_day": 3, "current_stage": "implementation_lab",
+                 "current_activity": "debug accumulator corner cases"}
+        before = dict(state)
+        self.assertEqual(resume_stage(state), {"current_day": 3, "current_stage": "implementation_lab",
+                                               "current_activity": "debug accumulator corner cases"})
+        self.assertEqual(state, before)
 
     def test_stage_requires_stage_specific_evidence(self):
         state = {"current_stage": "implementation_lab"}
@@ -70,11 +82,14 @@ class LearningStateTests(unittest.TestCase):
 
     def test_attempt_history_preserves_first_and_latest(self):
         state = {}
+        failed = {**BASE, "scores": {**BASE["scores"], "conceptual": 10},
+                  "closed_book_exam": {"completed": True, "closed_book": True,
+                                       "scores": {"conceptual": 10, "mathematical": 16}}}
+        record_attempt(state, 1, failed)
         record_attempt(state, 1, BASE)
-        improved = {**BASE, "scores": {k: v + 1 for k, v in BASE["scores"].items()}}
-        record_attempt(state, 1, improved)
         self.assertEqual(state["attempt_counts"]["1"], 2)
-        self.assertNotEqual(state["first_attempt_scores"]["1"], state["latest_attempt_scores"]["1"])
+        self.assertLess(state["first_attempt_scores"]["1"]["overall"], 80)
+        self.assertEqual(state["latest_attempt_scores"]["1"]["overall"], 80)
         self.assertEqual(len(state["examination_attempts"]), 2)
 
     def test_retention_reviews_and_revision_flag(self):

@@ -47,7 +47,12 @@ def day_passes(assessment: dict[str, Any]) -> bool:
     result = calculate_grade(assessment["scores"], assessment.get("applicable", list(CATEGORIES)))
     raw = sum(assessment["scores"].values())
     maximum = sum(CATEGORIES[k] for k in assessment.get("applicable", list(CATEGORIES)))
-    return (raw * 100 >= 80 * maximum and result["category_pass"]
+    exam = assessment.get("closed_book_exam", {})
+    exam_passes = False
+    if exam.get("completed") is True and exam.get("closed_book") is True:
+        exam_result = calculate_grade(exam.get("scores", {}), ["conceptual", "mathematical"])
+        exam_passes = exam_result["overall"] >= 70 and exam_result["category_pass"]
+    return (raw * 100 >= 80 * maximum and result["category_pass"] and exam_passes
             and assessment.get("mandatory_tests_passed") is True
             and assessment.get("viva_completed") is True
             and assessment.get("critical_misconceptions", []) == [])
@@ -63,6 +68,16 @@ def start_day(state: dict[str, Any], day: int) -> None:
         raise ValueError("This day is already complete")
     state["current_stage"] = "retention_quiz"
     state["current_activity"] = f"Day {day}: previous-learning retention quiz"
+
+
+
+def resume_stage(state: dict[str, Any]) -> dict[str, Any]:
+    """Return persisted activity without resetting stage or evidence."""
+    stage = state.get("current_stage")
+    if stage != "not_started" and stage not in STAGES:
+        raise ValueError("Cannot resume unknown workflow stage")
+    return {"current_day": state["current_day"], "current_stage": stage,
+            "current_activity": state.get("current_activity", "")}
 
 
 def advance(state: dict[str, Any], evidence: dict[str, Any]) -> str:
