@@ -2,6 +2,18 @@
 
 A practical, open learning path from tensor math to accelerator architecture. The main study targets are **ViM-Q** and **RedMulE**. Follow the [six-to-eight-hour 15-day intensive roadmap](MASTER.md#15-day-intensive-calendar-6-8-hours-daily), work through small reference-model assignments, then inspect published accelerator implementations. Core daily work is distinguished from optional deeper study.
 
+## Progress dashboard
+
+| Status | Current record |
+|---|---|
+| Completed days | 0 / 15 |
+| Current day | Day 1 — not started |
+| Overall completion | 0% |
+| Assessment results | None yet |
+| Next activity | Start Day 1 when explicitly requested |
+
+Use [daily checklist](PROGRESS.md) for the human-readable record and [learning state](LEARNING_STATE.json) for the persistent machine-readable status. Update both after each completed session; see [session instructions](AGENTS.md). Keep sensitive notes outside this public repository.
+
 ## Start here
 
 1. [Open the 15-day roadmap](MASTER.md)
