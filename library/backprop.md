@@ -114,7 +114,7 @@ Notice that the directions of the arrows
 (which illustrate data flow)
 are primarily rightward and upward.
 
-![Computational graph of forward propagation.](../img/forward.svg)
+[figure omitted from the text-only offline extract]
 :label:`fig_forward`
 
 ## Backpropagation

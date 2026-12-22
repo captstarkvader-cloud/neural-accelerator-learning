@@ -154,7 +154,7 @@ makes it easier to learn long-range dependencies
 within the sequence :cite:`Hochreiter.Bengio.Frasconi.ea.2001`.
 
 
-![Comparing CNN (padding tokens are omitted), RNN, and self-attention architectures.](../img/cnn-rnn-self-attention.svg)
+[figure omitted from the text-only offline extract]
 :label:`fig_cnn-rnn-self-attention`
 
 

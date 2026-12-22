@@ -16,8 +16,10 @@ hₜ=aₜ⊙hₜ₋₁+bₜuₜ, yₜ=Cₜhₜ+Duₜ. Δ,B,C can depend on input
 
 ## Study and practice
 
+- Mandatory video — Umar Jamil, [Mamba and S4 Explained](https://www.youtube.com/watch?v=8Q_tqwpTpVU). Focus on recurrent and convolution forms, scan and selective recurrence. Check derivations against the paper.
+
 - Mandatory, 45 min — [§3.2–3.3 Algorithms 1 and 2 (U)](https://arxiv.org/pdf/2312.00752).
-- Recommended, up to 40 min — Stanford CS231n Lecture 10, recurrence in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Recommended, up to 40 min — Stanford CS231n Lecture 10, recurrence in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Map one update to streams. Contrast exact discretization with the implemented drive.
 - Use the [selective assignment](../../projects/selective/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

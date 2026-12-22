@@ -17,7 +17,7 @@ Yᵢⱼ=Σₖ XᵢₖWₖⱼ. M rows, K contracted terms, N columns.
 ## Study and practice
 
 - Mandatory, 45 min — [Matrix--Matrix Multiplication and Reduction](../../library/linear-algebra.md).
-- Recommended, up to 40 min — 3Blue1Brown linear algebra, Ch. 3 in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Recommended, up to 40 min — Complete the [3Blue1Brown linear algebra series](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr), focusing first on vectors, linear combinations, transformations and matrix multiplication. Use the [video library](../../VIDEOS.md) for the staged sequence. Relate one diagram to today's equation.
 - Trace a 2×3 by 3×2 product and its byte offsets in both storage orders.
 - Use the [matmul assignment](../../projects/matmul/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

@@ -17,7 +17,7 @@ Output width floor((W+2P−K)/S)+1 for unit dilation.
 ## Study and practice
 
 - Mandatory, 45 min — [Cross-Correlation and Receptive Field](../../library/conv-layer.md).
-- Recommended, up to 40 min — Stanford CS231n Lecture 5, convolution in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Recommended, up to 40 min — Stanford CS231n Lecture 5, convolution in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Trace overlapping windows and identify reusable lines.
 - Use the [conv assignment](../../projects/conv/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

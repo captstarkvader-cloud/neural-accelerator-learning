@@ -62,7 +62,7 @@ The shape of the *kernel window* (or *convolution window*)
 is given by the height and width of the kernel
 (here it is $2 \times 2$).
 
-![Two-dimensional cross-correlation operation. The shaded portions are the first output element as well as the input and kernel tensor elements used for the output computation: $0\times0+1\times1+3\times2+4\times3=19$.](../img/correlation.svg)
+[figure omitted from the text-only offline extract]
 :label:`fig_correlation`
 
 In the two-dimensional cross-correlation operation,
@@ -552,7 +552,7 @@ shapes. Later on, :citet:`Field.1987` illustrated this effect on natural
 images with, what can only be called, convolutional kernels.
 We reprint a key figure in :numref:`field_visual` to illustrate the striking similarities.
 
-![Figure and caption taken from :citet:`Field.1987`: An example of coding with six different channels. (Left) Examples of the six types of sensor associated with each channel. (Right) Convolution of the image in (Middle) with the six sensors shown in (Left). The response of the individual sensors is determined by sampling these filtered images at a distance proportional to the size of the sensor (shown with dots). This diagram shows the response of only the even symmetric sensors.](../img/field-visual.png)
+[figure omitted from the text-only offline extract]
 :label:`field_visual`
 
 As it turns out, this relation even holds for the features computed by deeper layers of networks trained on image classification tasks, as demonstrated in, for example, :citet:`Kuzovkin.Vicente.Petton.ea.2018`. Suffice it to say, convolutions have proven to be an incredibly powerful tool for computer vision, both in biology and in code. As such, it is not surprising (in hindsight) that they heralded the recent success in deep learning.

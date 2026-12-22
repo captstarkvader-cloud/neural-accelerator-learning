@@ -146,7 +146,7 @@ fed into the fully connected output layer
 to compute the output
 $\mathbf{O}_t$ of the current time step $t$.
 
-![An RNN with a hidden state.](../img/rnn.svg)
+[figure omitted from the text-only offline extract]
 :label:`fig_rnn`
 
 We just mentioned that the calculation of $\mathbf{X}_t \mathbf{W}_{\textrm{xh}} + \mathbf{H}_{t-1} \mathbf{W}_{\textrm{hh}}$ for the hidden state is equivalent to
@@ -217,7 +217,7 @@ we tokenize text into characters rather than words
 and consider a *character-level language model*.
 :numref:`fig_rnn_train` demonstrates how to predict the next character based on the current and previous characters via an RNN for character-level language modeling.
 
-![A character-level language model based on the RNN. The input and target sequences are "machin" and "achine", respectively.](../img/rnn-train.svg)
+[figure omitted from the text-only offline extract]
 :label:`fig_rnn_train`
 
 During the training process,

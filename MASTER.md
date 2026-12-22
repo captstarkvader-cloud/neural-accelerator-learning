@@ -4,7 +4,7 @@
 
 The primary goal is independent analysis of ViM-Q recurrent storage and operand service. The second is engineering fluency with RedMulE casts, training dependencies and reuse. Assume basic Python loops, algebra, derivatives, binary integers and familiarity with clocks. If needed, spend an extra session on the prerequisite before advancing. No expectation of mastery in fifteen days.
 
-[Reading list](READING_LIST.md) · [Glossary](GLOSSARY.md) · [Research targets](RESEARCH_TARGETS.md) · [Paper notes](PAPER_TEMPLATE.md) · [Experiment record](EXPERIMENT_TEMPLATE.md) · [Source policy](upstream/README.md) · [Inventory](INVENTORY.md)
+[Reading list](READING_LIST.md) · [Video library](VIDEOS.md) · [Glossary](GLOSSARY.md) · [Research targets](RESEARCH_TARGETS.md) · [Paper notes](PAPER_TEMPLATE.md) · [Experiment record](EXPERIMENT_TEMPLATE.md) · [Source policy](upstream/README.md) · [Inventory](INVENTORY.md)
 
 ## Intensive calendar
 
@@ -27,6 +27,10 @@ Budget 4 hours/day. Use 45 min mandatory reading, 45 min derivation, 90 min prac
 |[13. ViM-Q source dissection](topics/13-recurrent-rtl/README.md)|[§2 ViM-Q state enables and stream diagram](https://arxiv.org/pdf/2605.01935)|[recurrent-rtl](projects/recurrent-rtl/README.md)|What ensures a read sees the new state?|
 |[14. Independent recurrent RTL](topics/14-recurrent-rtl/README.md)|[ViM-Q §§V–VI Figs. 7 and 10 (U)](https://arxiv.org/pdf/2605.01935)|[recurrent-rtl](projects/recurrent-rtl/README.md)|What happens if output stalls during a state write?|
 |[15. Design-space exploration](topics/15-dataflow/README.md)|[ViM-Q Table V and design alternatives](https://arxiv.org/pdf/2605.01935)|[dataflow](projects/dataflow/README.md)|Which observation would reverse your ranking?|
+
+## Before the 15 days
+
+If vectors, derivatives or Python are rusty, take one day to review the first five chapters of the [3Blue1Brown linear algebra series](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr), then work through Karpathy’s [micrograd lecture](https://www.youtube.com/watch?v=VMj-3S1tku0) through the first manual backpropagation and optimization steps.
 
 ## Dependencies and completion gates
 

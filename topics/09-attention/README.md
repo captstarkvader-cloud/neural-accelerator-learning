@@ -17,7 +17,7 @@ Attention=softmax(QKᵀ/√d)V over keys of width d.
 ## Study and practice
 
 - Mandatory, 45 min — [Self-attention and positional encoding](../../library/self-attention-and-positional-encoding.md).
-- Recommended, up to 40 min — 3Blue1Brown attention, Ch. 6 in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Recommended, up to 40 min — 3Blue1Brown attention, Ch. 6 in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Trace a masked three-token head. Identify which layouts change.
 - Use the [attention assignment](../../projects/attention/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

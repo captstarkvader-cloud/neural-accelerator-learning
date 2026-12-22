@@ -1,18 +1,20 @@
 # Workspace inventory
 
-57 tracked learning files. Local .venv is excluded.
+Public learning files tracked in this repository. The local Python environment is excluded.
 
 - [.gitignore](.gitignore)
 - [AGENTS.md](AGENTS.md)
 - [ENVIRONMENT.md](ENVIRONMENT.md)
 - [EXPERIMENT_TEMPLATE.md](EXPERIMENT_TEMPLATE.md)
 - [GLOSSARY.md](GLOSSARY.md)
+- [LICENSE](LICENSE)
 - [MASTER.md](MASTER.md)
 - [PAPER_TEMPLATE.md](PAPER_TEMPLATE.md)
 - [PROGRESS.md](PROGRESS.md)
 - [READING_LIST.md](READING_LIST.md)
 - [README.md](README.md)
 - [RESEARCH_TARGETS.md](RESEARCH_TARGETS.md)
+- [VIDEOS.md](VIDEOS.md)
 - [architectures/redmule/README.md](architectures/redmule/README.md)
 - [architectures/vim-q/README.md](architectures/vim-q/README.md)
 - [independent/README.md](independent/README.md)

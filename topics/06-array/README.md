@@ -16,8 +16,11 @@ An ideal R×C mesh peaks at RC MACs/tick. Diagonal wavefront delay is i+j.
 
 ## Study and practice
 
-- Mandatory, 45 min — [Gemmini §2 mesh and operand order](../../https://github.com/ucb-bar/gemmini/tree/master).
-- Recommended, up to 40 min — ETH Lecture 27 in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Mandatory supplement — Sze et al., [DNN processing tutorial and survey](https://arxiv.org/abs/1703.09039), §§II–IV.
+- Recommended — MIT [6.5930/1](https://csg.csail.mit.edu/6.5930/) lectures on architecture, memory/dataflow and accelerators.
+
+- Mandatory, 45 min — [Gemmini §2 mesh and operand order](https://github.com/ucb-bar/gemmini/tree/master).
+- Recommended, up to 40 min — ETH Lecture 27 in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Draw a 3×2 wavefront with one global hold.
 - Use the [array assignment](../../projects/array/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

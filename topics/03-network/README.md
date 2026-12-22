@@ -16,8 +16,10 @@ For Y=XW and E=∂L/∂Y, dX=EWᵀ and dW=XᵀE.
 
 ## Study and practice
 
+- Mandatory video — Karpathy’s [micrograd lecture](https://www.youtube.com/watch?v=VMj-3S1tku0), graph backward and manual optimization sections.
+
 - Mandatory, 45 min — [Computational Graph and Backpropagation](../../library/backprop.md).
-- Recommended, up to 40 min — 3Blue1Brown backpropagation calculus, Ch. 4 in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Recommended, up to 40 min — 3Blue1Brown backpropagation calculus, Ch. 4 in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Sketch a reverse tape and compare one gradient with a centered finite difference away from a kink.
 - Use the [network assignment](../../projects/network/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

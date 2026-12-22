@@ -165,7 +165,7 @@ This architecture is commonly called
 a *multilayer perceptron*,
 often abbreviated as *MLP* (:numref:`fig_mlp`).
 
-![An MLP with a hidden layer of five hidden units.](../img/mlp.svg)
+[figure omitted from the text-only offline extract]
 :label:`fig_mlp`
 
 This MLP has four inputs, three outputs,

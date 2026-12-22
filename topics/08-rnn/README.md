@@ -17,7 +17,7 @@ hₜ=tanh(Wxₜ+Uhₜ₋₁+b). State links time steps.
 ## Study and practice
 
 - Mandatory, 45 min — [Recurrent Neural Networks with Hidden States](../../library/rnn.md).
-- Recommended, up to 40 min — Stanford CS231n Lecture 10, recurrence in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Recommended, up to 40 min — Stanford CS231n Lecture 10, recurrence in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Unroll three steps and mark the feedback dependency.
 - Use the [rnn assignment](../../projects/rnn/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

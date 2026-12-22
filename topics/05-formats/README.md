@@ -16,8 +16,10 @@ Signed Q with F fractional bits decodes integer d as d·2^(−F). Products add f
 
 ## Study and practice
 
-- Mandatory, 45 min — [Arithmetic contracts and fixed grids](../../https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html).
-- Recommended, up to 40 min — MIT 6.5940 Lecture 6 in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Recommended — Parhami, [Computer Arithmetic](https://web.ece.ucsb.edu/~parhami/text_comp_arit.htm), number representations, addition and floating-point rounding. Inspect [HardFloat RTL and test documentation](https://www.jhauser.us/arithmetic/HardFloat.html).
+
+- Mandatory, 45 min — [Arithmetic contracts and fixed grids](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html).
+- Recommended, up to 40 min — MIT 6.5940 Lecture 6 in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Compare rounding before and after summation. Specify a fixed MAC interface.
 - Use the [formats assignment](../../projects/formats/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 
