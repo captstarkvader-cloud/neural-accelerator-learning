@@ -1,0 +1,7 @@
+.venv/
+upstream/*/
+research/
+notes/
+*.vcd
+*.fst
+__pycache__/

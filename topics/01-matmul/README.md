@@ -1,0 +1,36 @@
+# Day 1 · Linear algebra and tensors
+
+[Master](../../MASTER.md) · [Progress](../../PROGRESS.md)
+
+**Prerequisite** — Basic algebra and Python. Review earlier gaps before the lab.
+
+## Purpose and hardware interpretation
+
+RedMulE broadcasts operands. Label which index stays fixed at a PE.
+
+## Mathematics
+
+Yᵢⱼ=Σₖ XᵢₖWₖⱼ. M rows, K contracted terms, N columns.
+
+**Worked miniature** — [2,3] dotted with [4,1] gives 11. A 2×3 by 3×4 product owns eight outputs.
+
+## Study and practice
+
+- Mandatory, 45 min — [Matrix--Matrix Multiplication and Reduction](../../library/linear-algebra.md).
+- Recommended, up to 40 min — 3Blue1Brown linear algebra, Ch. 3 in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Trace a 2×3 by 3×2 product and its byte offsets in both storage orders.
+- Use the [matmul assignment](../../projects/matmul/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
+
+## Exit check
+
+When does transpose require copying? Which operand would you retain if storage halved?
+
+Finish when you can reproduce the example from memory, explain your trace and defend your answer with units or tensor indices.
+
+## Learner notes
+
+Prediction —
+
+Trace and discrepancy —
+
+Question for tomorrow —

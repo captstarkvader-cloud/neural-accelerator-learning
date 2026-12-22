@@ -1,0 +1,36 @@
+# Day 10 · Discrete state spaces
+
+[Master](../../MASTER.md) · [Progress](../../PROGRESS.md)
+
+**Prerequisite** — Day 9, Transformers and attention. Review earlier gaps before the lab.
+
+## Purpose and hardware interpretation
+
+Separate coefficient preparation from state updates in ViM-Q.
+
+## Mathematics
+
+dh/dt=Ah+Bu. Under held input, a=exp(AΔ), b=B(exp(AΔ)−1)/A for scalar nonzero A. h'=ah+bu.
+
+**Worked miniature** — For A=0 the limit is b=BΔ. B=2, Δ=0.5 gives b=1.
+
+## Study and practice
+
+- Mandatory, 45 min — [§2 state equations and discretization (U)](https://arxiv.org/pdf/2312.00752).
+- Recommended, up to 40 min — Stanford CS231n Lecture 10, recurrence in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Discretize a stable scalar decay and compare two step sizes.
+- Use the [ssm assignment](../../projects/ssm/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
+
+## Exit check
+
+Why must the A=0 case be handled? Which operand would you retain if storage halved?
+
+Finish when you can reproduce the example from memory, explain your trace and defend your answer with units or tensor indices.
+
+## Learner notes
+
+Prediction —
+
+Trace and discrepancy —
+
+Question for tomorrow —

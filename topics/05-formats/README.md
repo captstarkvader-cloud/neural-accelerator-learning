@@ -1,0 +1,36 @@
+# Day 5 · Computer arithmetic
+
+[Master](../../MASTER.md) · [Progress](../../PROGRESS.md)
+
+**Prerequisite** — Day 4, Convolution and vision. Review earlier gaps before the lab.
+
+## Purpose and hardware interpretation
+
+ViM-Q stores fixed state. RedMulE casts floating operands before FMA.
+
+## Mathematics
+
+Signed Q with F fractional bits decodes integer d as d·2^(−F). Products add fractional widths.
+
+**Worked miniature** — Raw −5 with F=2 means −1.25. At F=1 it is a rounding tie.
+
+## Study and practice
+
+- Mandatory, 45 min — [Arithmetic contracts and fixed grids](../../https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html).
+- Recommended, up to 40 min — MIT 6.5940 Lecture 6 in the [video index](../../READING_LIST.md#video-index). Relate one diagram to today's equation.
+- Compare rounding before and after summation. Specify a fixed MAC interface.
+- Use the [formats assignment](../../projects/formats/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
+
+## Exit check
+
+Can saturation and cancellation commute? Which operand would you retain if storage halved?
+
+Finish when you can reproduce the example from memory, explain your trace and defend your answer with units or tensor indices.
+
+## Learner notes
+
+Prediction —
+
+Trace and discrepancy —
+
+Question for tomorrow —
