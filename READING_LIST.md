@@ -22,6 +22,10 @@ Mandatory in day order. Times are study allocations. Local extracts downloaded a
 
 Use the [topic-organized video library](VIDEOS.md). It includes complete linear algebra and micrograd recommendations, accelerator tutorials, arithmetic RTL references, and the SSM and Mamba sequence. Direct video links were checked during this update.
 
+## Mamba evolution
+
+- Advanced mandatory, 60–90 min after Mamba-1 — Gu and Dao, [Transformers are SSMs](https://arxiv.org/abs/2405.21060), §§2–4 and SSD algorithm. Contrast selective scan and head-wise chunked state-space duality.
+
 ## Foundational architecture papers
 
 - Mandatory, 60 min — [Eyeriss](https://ieeexplore.ieee.org/document/7738524), §III and Figs. 5–8. Reuse and row-stationary dataflow.

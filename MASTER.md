@@ -8,7 +8,7 @@ The primary goal is independent analysis of ViM-Q recurrent storage and operand 
 
 ## Intensive calendar
 
-Budget 4 hours/day. Use 45 min mandatory reading, 45 min derivation, 90 min practical work, 40 min recommended video excerpt and 20 min recall. Split unfinished builds across later sessions. Each day links a guide, primary reading and assignment. Days 5 and 6 also start the [fixed MAC](projects/fixed-mac/README.md) and [floating arithmetic](projects/floating/README.md) specifications.
+Budget six to eight hours/day during the intensive period. A typical six-hour day has 90 min core reading, 60 min lecture/video, 90 min derivation and paper tracing, 150 min practical work and 30 min recall. Use up to two additional hours for the longer video or textbook sections. The 15-day sequence is catch-up, so defer unfinished depth to the advanced track. Each day links a guide, primary reading and assignment. Days 5 and 6 also start the [fixed MAC](projects/fixed-mac/README.md) and [floating arithmetic](projects/floating/README.md) specifications.
 
 |Day and guide|Mandatory selection (45 min)|Practice|Outcome to defend|
 |---|---|---|---|
@@ -38,6 +38,10 @@ If vectors, derivatives or Python are rusty, take one day to review the first fi
 2. Days 5–7 build arithmetic → compute placement → memory limits. Pass with a rounding counterexample, a wavefront and a port budget.
 3. Days 8–12 use gradients and memory analysis to contrast recurrent feedback, attention and selective dynamics. Pass by deriving a scalar discretization and tracing both directions through one patch sequence.
 4. Days 13–15 connect these models to [ViM-Q](architectures/vim-q/README.md). Pass the intensive stage with an annotated source trace, independent RTL specification, verification plan and controlled comparison. Track working RTL separately.
+
+## Advanced Mamba reading
+
+After Day 11, read Gu and Dao, [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](https://arxiv.org/abs/2405.21060), §§2–4 and the SSD algorithm. Compare Mamba-1 selective scan with Mamba-2 head-wise state-space duality, chunking and matrix-shaped computation. Add this after Mamba-1 and before advanced ViM-Q source work. Mamba-2 informs the model evolution; it does not change the ViM-Q implementation under study.
 
 ## After Day 15
 

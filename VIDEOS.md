@@ -25,6 +25,12 @@ Topic-organized video starting points. Use captions where available and pause to
 - **Evaluation**, [How to Evaluate Efficient Deep Neural Network Approaches](https://www.youtube.com/watch?v=HTu7RokJsxc), Vivienne Sze. Pair with the course's metrics lecture.
 - **Recommended**, ISCA [Timeloop/Accelergy tutorial](https://www.youtube.com/watch?v=dchmgjmt5Yk), mapping and energy-model concepts.
 
+- **Advanced follow-up**, Mamba-2 [Transformers are SSMs](https://arxiv.org/abs/2405.21060), §§2–4 and SSD algorithm. Read after Mamba-1 and compare selective scan, head-wise state-space duality and chunked execution.
+
+## Accelerator architecture · continued
+
+- ETH Zürich, [Lecture 27: Systolic Arrays](https://www.youtube.com/watch?v=8zbh4gWGa7I). Focus on wavefront timing, operand skew and PE reuse.
+
 ## Computer arithmetic · 3–5 hours
 
 - **Book**, Behrooz Parhami, *Computer Arithmetic: Algorithms and Hardware Designs*, 2nd ed. Study chapters on number representations, addition, multiplication, division, floating-point arithmetic and rounding. [Author's book page](https://web.ece.ucsb.edu/~parhami/text_comp_arit.htm). Library purchase or institutional access may be needed.
@@ -34,7 +40,6 @@ Topic-organized video starting points. Use captions where available and pause to
 
 ## Recurrent networks and attention · 1–2 hours
 
-- ETH architecture [Lecture 27, systolic arrays](https://www.youtube.com/watch?v=8zbh4gWGa7I).
 - Stanford CS231n [Lecture 10, recurrent networks](https://www.youtube.com/watch?v=6niqTuYFZLQ).
 - [Attention explanation](https://www.youtube.com/watch?v=eMlx5fFNoYc), then the local attention chapter.
 
