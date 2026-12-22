@@ -16,10 +16,12 @@ dh/dt=Ah+Bu. Under held input, a=exp(AΔ), b=B(exp(AΔ)−1)/A for scalar nonzer
 
 ## Study and practice
 
+Use the [six-hour daily core](../../MASTER.md#15-day-intensive-calendar-6-8-hours-daily) for theory, derivation, Python, hardware analysis and review. Optional resources below extend the day by up to two hours and may be deferred.
+
 - Start with [A Visual Guide to Mamba and State Space Models](https://www.maartengrootendorst.com/blog/mamba/) and [The Annotated S4](https://srush.github.io/annotated-s4/). Treat the visual guide as intuition, then derive the equations here.
 
-- Mandatory, 45 min — [§2 state equations and discretization (U)](https://arxiv.org/pdf/2312.00752).
-- Recommended, up to 40 min — Stanford CS231n Lecture 10, recurrence in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
+- Core reading, 45 min — [§2 state equations and discretization (U)](https://arxiv.org/pdf/2312.00752).
+- Optional deeper study, up to 40 min — Stanford CS231n Lecture 10, recurrence in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Discretize a stable scalar decay and compare two step sizes.
 - Use the [ssm assignment](../../projects/ssm/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

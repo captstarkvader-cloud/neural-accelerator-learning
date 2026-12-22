@@ -1,6 +1,6 @@
 # Neural Accelerator Learning
 
-A practical, open learning path from tensor math to accelerator architecture. The main study targets are **ViM-Q** and **RedMulE**. Follow the six-to-eight-hour 15-day intensive roadmap, work through small reference-model assignments, then inspect published accelerator implementations. Core daily work is distinguished from optional deeper study.
+A practical, open learning path from tensor math to accelerator architecture. The main study targets are **ViM-Q** and **RedMulE**. Follow the [six-to-eight-hour 15-day intensive roadmap](MASTER.md#15-day-intensive-calendar-6-8-hours-daily), work through small reference-model assignments, then inspect published accelerator implementations. Core daily work is distinguished from optional deeper study.
 
 ## Start here
 

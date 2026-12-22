@@ -16,8 +16,10 @@ H=ReLU(XW+b). Broadcast b over rows.
 
 ## Study and practice
 
-- Mandatory, 45 min — [Hidden Layers and Activation Functions](../../library/mlp.md).
-- Recommended, up to 40 min — 3Blue1Brown neural networks, Ch. 1 in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
+Use the [six-hour daily core](../../MASTER.md#15-day-intensive-calendar-6-8-hours-daily) for theory, derivation, Python, hardware analysis and review. Optional resources below extend the day by up to two hours and may be deferred.
+
+- Core reading, 45 min — [Hidden Layers and Activation Functions](../../library/mlp.md).
+- Optional deeper study, up to 40 min — 3Blue1Brown neural networks, Ch. 1 in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Draw the lifetime of each value through two affine layers.
 - Use the [network assignment](../../projects/network/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 

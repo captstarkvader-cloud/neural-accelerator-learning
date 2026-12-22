@@ -6,9 +6,9 @@ The primary goal is independent analysis of ViM-Q recurrent storage and operand 
 
 [Reading list](READING_LIST.md) · [Video library](VIDEOS.md) · [Glossary](GLOSSARY.md) · [Research targets](RESEARCH_TARGETS.md) · [Paper notes](PAPER_TEMPLATE.md) · [Experiment record](EXPERIMENT_TEMPLATE.md) · [Source policy](upstream/README.md) · [Inventory](INVENTORY.md)
 
-## Intensive calendar
+## 15-day intensive calendar (6-8 hours daily)
 
-Plan six to eight hours/day. Core plan: 60 min required reading and lecture, 90 min mathematical derivation, 120 min Python exercise, 60 min hardware analysis, 30 min review and breaks between blocks. This is six hours of study. Use up to two more hours for clearly optional video or deeper chapters. Optional material can move to the advanced track. Do not treat the full linked series or book as a daily prerequisite. Day guides identify the required short sections and practical task. Each day links a guide, primary reading and assignment. Days 5 and 6 also start the [fixed MAC](projects/fixed-mac/README.md) and [floating arithmetic](projects/floating/README.md) specifications.
+Plan six to eight hours/day. The six-hour core includes 60 min required theory and lecture, 90 min mathematical derivation, 120 min Python exercises, 60 min hardware analysis and 30 min review. Take breaks outside this study-time total. Add up to two hours of optional deeper video or reading. The complete linked series and books are not daily prerequisites. Each day guide identifies the required sections and practical assignment. Each day links a guide, primary reading and assignment. Days 5 and 6 also start the [fixed MAC](projects/fixed-mac/README.md) and [floating arithmetic](projects/floating/README.md) specifications.
 
 |Day and guide|Mandatory core reading (45–60 min)|Practice|Outcome to defend|
 |---|---|---|---|

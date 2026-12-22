@@ -16,8 +16,10 @@ Transfer=valid AND ready. State must commit once per accepted update.
 
 ## Study and practice
 
-- Mandatory, 45 min — [ViM-Q §§V–VI Figs. 7 and 10 (U)](https://arxiv.org/pdf/2605.01935).
-- Recommended, up to 40 min — ETH Lecture 22 in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
+Use the [six-hour daily core](../../MASTER.md#15-day-intensive-calendar-6-8-hours-daily) for theory, derivation, Python, hardware analysis and review. Optional resources below extend the day by up to two hours and may be deferred.
+
+- Core reading, 45 min — [ViM-Q §§V–VI Figs. 7 and 10 (U)](https://arxiv.org/pdf/2605.01935).
+- Optional deeper study, up to 40 min — ETH Lecture 22 in the [video index](../../VIDEOS.md). Relate one diagram to today's equation.
 - Specify stalls, reset and read/write collisions before coding. Sketch a testbench.
 - Use the [recurrent-rtl assignment](../../projects/recurrent-rtl/README.md) for the engineering session. Start with a tiny input and a prediction. Record any unfinished implementation separately.
 
