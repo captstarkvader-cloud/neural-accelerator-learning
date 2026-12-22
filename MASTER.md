@@ -8,9 +8,9 @@ The primary goal is independent analysis of ViM-Q recurrent storage and operand 
 
 ## Intensive calendar
 
-Budget six to eight hours/day during the intensive period. A typical six-hour day has 90 min core reading, 60 min lecture/video, 90 min derivation and paper tracing, 150 min practical work and 30 min recall. Use up to two additional hours for the longer video or textbook sections. The 15-day sequence is catch-up, so defer unfinished depth to the advanced track. Each day links a guide, primary reading and assignment. Days 5 and 6 also start the [fixed MAC](projects/fixed-mac/README.md) and [floating arithmetic](projects/floating/README.md) specifications.
+Plan six to eight hours/day. Core plan: 60 min required reading and lecture, 90 min mathematical derivation, 120 min Python exercise, 60 min hardware analysis, 30 min review and breaks between blocks. This is six hours of study. Use up to two more hours for clearly optional video or deeper chapters. Optional material can move to the advanced track. Do not treat the full linked series or book as a daily prerequisite. Day guides identify the required short sections and practical task. Each day links a guide, primary reading and assignment. Days 5 and 6 also start the [fixed MAC](projects/fixed-mac/README.md) and [floating arithmetic](projects/floating/README.md) specifications.
 
-|Day and guide|Mandatory selection (45 min)|Practice|Outcome to defend|
+|Day and guide|Mandatory core reading (45–60 min)|Practice|Outcome to defend|
 |---|---|---|---|
 |[1. Linear algebra and tensors](topics/01-matmul/README.md)|[Matrix--Matrix Multiplication and Reduction](library/linear-algebra.md)|[matmul](projects/matmul/README.md)|When does transpose require copying?|
 |[2. Neural forward propagation](topics/02-network/README.md)|[Hidden Layers and Activation Functions](library/mlp.md)|[network](projects/network/README.md)|Why cannot two layers with ReLU always be collapsed?|
@@ -41,7 +41,7 @@ If vectors, derivatives or Python are rusty, take one day to review the first fi
 
 ## Advanced Mamba reading
 
-After Day 11, read Gu and Dao, [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](https://arxiv.org/abs/2405.21060), §§2–4 and the SSD algorithm. Compare Mamba-1 selective scan with Mamba-2 head-wise state-space duality, chunking and matrix-shaped computation. Add this after Mamba-1 and before advanced ViM-Q source work. Mamba-2 informs the model evolution; it does not change the ViM-Q implementation under study.
+This is optional after the 15-day core and required before proposing Mamba-specific architectural changes. After Day 11, read Gu and Dao, [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](https://arxiv.org/abs/2405.21060), §§2–4 and the SSD algorithm. Compare Mamba-1 selective scan with Mamba-2 head-wise state-space duality, chunking and matrix-shaped computation. Add this after Mamba-1 and before advanced ViM-Q source work. Mamba-2 informs the model evolution; it does not change the ViM-Q implementation under study.
 
 ## After Day 15
 

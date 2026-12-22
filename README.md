@@ -1,6 +1,6 @@
 # Neural Accelerator Learning
 
-A practical, open learning path from tensor math to accelerator architecture. The main study targets are **ViM-Q** and **RedMulE**. Follow the 15-day intensive roadmap, work through small reference-model assignments, then inspect published accelerator implementations.
+A practical, open learning path from tensor math to accelerator architecture. The main study targets are **ViM-Q** and **RedMulE**. Follow the six-to-eight-hour 15-day intensive roadmap, work through small reference-model assignments, then inspect published accelerator implementations. Core daily work is distinguished from optional deeper study.
 
 ## Start here
 
@@ -12,7 +12,7 @@ A practical, open learning path from tensor math to accelerator architecture. Th
 
 - [ViM-Q architecture](architectures/vim-q/README.md) — selective state-space computation, recurrent state storage, coefficient delivery and source dissection.
 - [RedMulE architecture](architectures/redmule/README.md) — floating-point matrix operations, conversion, buffers and dependent GEMMs.
-- [Reading list](READING_LIST.md), [video library](VIDEOS.md) and [glossary](GLOSSARY.md)
+- [Reading list](READING_LIST.md), [video library](VIDEOS.md), [glossary](GLOSSARY.md) and the [advanced Mamba-2 reading](MASTER.md#advanced-mamba-reading)
 
 The [topic guides](topics/) connect mathematics to hardware. [Project specifications](projects/) describe reference models and future RTL assignments. They contain requirements and checks, not completed solutions.
 

@@ -1,6 +1,8 @@
 # Progress
 
-Leave unchecked until you can defend the outcome. Add date, hours, evidence path, open question and next action.
+The intensive plan is six to eight hours daily. Log actual time and evidence. The required core is theory, derivation, Python practice, hardware analysis and review. Optional deeper viewing or reading is separate and can move to the advanced track. Leave items unchecked until you can defend the outcome.
+
+Daily record format: date · total study hours · theory/derivation · Python exercise · hardware analysis · review · evidence path · open question. Mark a day complete only after the guide’s exit check.
 
 - [ ] Day 1 — Linear algebra and tensors
 - [ ] Day 2 — Neural forward propagation
@@ -22,3 +24,4 @@ Leave unchecked until you can defend the outcome. Add date, hours, evidence path
 - [ ] RedMulE training trace
 - [ ] ViM-Q baseline reproduced
 - [ ] Research review
+- [ ] Advanced Mamba-2 / SSD reading after Mamba-1
